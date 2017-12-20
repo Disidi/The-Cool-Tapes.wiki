@@ -6,6 +6,16 @@ Rolling Chairs
 * icon for rolly chair
 
 Coaster/Waiter Bot
-*arch-nemesis of cook
-*stalks thirsty/hungry players, attempts to feed/water them
-*delivers orders to cook
+* arch-nemesis of cook
+* stalks thirsty/hungry players, attempts to feed/water them
+* delivers orders to cook
+
+Corndog Bush (Cattails
+* corndog plant
+* spawns cattails and reeds
+* can be converted to corndogs and thatching respectively
+
+Haunted Ruins
+
+
+Ruins
